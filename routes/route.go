@@ -3,6 +3,9 @@ package routes
 import (
 	"fmt"
 	"net/http"
+	r.GET("/list-user", handlers.ListUsers)
+auth.DELETE("/delete-user/:id", handlers.DeleteUser)
+auth.PUT("/add-balance", handlers.AddBalance)
 
 	"github.com/Shercosta/digi-wallet/middleware"
 	"github.com/Shercosta/digi-wallet/models"
